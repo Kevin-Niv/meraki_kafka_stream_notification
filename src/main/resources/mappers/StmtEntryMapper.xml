@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<StmtEntry>
+    <!--
+        <t24report>
+            <fieldName>RECID</fieldName>
+            <fieldNumber>-1</fieldNumber>
+            <fieldPos>-1</fieldPos>
+        </t24report>
+    -->
+
+    <t24report>
+        <fieldName>accountNumber</fieldName>
+        <fieldNumber>1</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>companyCode</fieldName>
+        <fieldNumber>2</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>currency</fieldName>
+        <fieldNumber>12</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>amountLcy</fieldName>
+        <fieldNumber>3</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>txnCode</fieldName>
+        <fieldNumber>4</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>theirReference</fieldName>
+        <fieldNumber>5</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>narrative</fieldName>
+        <fieldNumber>6</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>accountOfficer</fieldName>
+        <fieldNumber>9</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>category</fieldName>
+        <fieldNumber>10</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>valueDate</fieldName>
+        <fieldNumber>11</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>amountFcy</fieldName>
+        <fieldNumber>13</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>ourReference</fieldName>
+        <fieldNumber>17</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>exposureDate</fieldName>
+        <fieldNumber>19</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>bookingDate</fieldName>
+        <fieldNumber>25</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>txnReference</fieldName>
+        <fieldNumber>23</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>dateTime</fieldName>
+        <fieldNumber>31</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>authorizer</fieldName>
+        <fieldNumber>32</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>customerID</fieldName>
+        <fieldNumber>8</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+    <t24report>
+        <fieldName>systemId</fieldName>
+        <fieldNumber>24</fieldNumber>
+        <fieldPos>1</fieldPos>
+    </t24report>
+
+</StmtEntry>
