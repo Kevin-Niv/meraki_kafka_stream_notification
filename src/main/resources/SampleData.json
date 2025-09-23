@@ -1,0 +1,60 @@
+-------Sample Input data:
+
+{
+  "table": "T24.FKES_STMT_ENTRY",
+  "op_type": "U",
+  "op_ts": "2024-04-12 10:49:30.327092",
+  "current_ts": "2024-04-12 10:42:35.072000",
+  "pos": "00000000050005447716",
+  "primary_keys": [
+    "RECID"
+  ],
+  "tokens": {
+    "txid": "0.24.28.18305613",
+    "csn": "1452673406856"
+  },
+  "before": {
+    "RECID": "177567546955570.000001",
+    "XMLRECORD": null
+  },
+  "after": {
+    "RECID": "177567546955570.000001",
+    "XMLRECORD":"<row id='177567546955570.000001' xml:space='preserve'><c1>1293210829</c1><c2>UG0010022</c2><c3>-676000000</c3><c4>814</c4><c5>AA162261JT2S</c5><c6>Account</c6><c6 m='3'>Capture Balance</c6><c6 m='4'></c6><c8>2335438</c8><c9>4658</c9><c10>3091</c10><c11>20160813</c11><c12>USD</c12><c13>-200000</c13><c14>3380</c14><c16>TR</c16><c17>2150128748</c17><c19>20160813</c19><c20>1</c20><c23>AAACT16226WFC2Q54K</c23><c24>AAAA</c24><c25>20160813</c25><c26>177567546955570.00</c26><c26 m='2'>1-2</c26><c29>1</c29><c30>38_MADHAN.1__OFS_DM.OFS.SRC</c30><c31>1608111526</c31><c32>38_MADHAN.1</c32><c36>CURACCOUNT</c36><c39>AC.1.TR.USD.3091.3100.UG..6M..2310.UG..4658...UG0010022</c39><c91>CLDEFAULT</c91><c100>20160813</c100><c101>CURACCOUNT</c101><c104>1</c104></row>"
+    }
+}
+
+
+--------- Sample output:
+{
+  "customerNo" : "2335438",
+  "smsEmailAlert" : "BOTH",
+  "allAccounts" : "YES",
+  "accountNumber" : [ "1293210829", "1293210022" ],
+  "transType" : "BOTH",
+  "email" : "customer1@example.com",
+  "smsTriggerAmt" : "1.00",
+  "mobileNumber" : "+254700000001",
+  "waiveCharge" : "NO",
+  "chargeCode" : "STD",
+  "subscriberStatus" : "ACTIVE",
+  "transaction" : {
+    "amount" : -200000
+  }
+}
+
+{
+  "customerNo" : "2335439",
+  "smsEmailAlert" : "BOTH",
+  "allAccounts" : "NO",
+  "accountNumber" : [ "1293210830" ],
+  "transType" : "BOTH",
+  "email" : "customer1@example.com",
+  "smsTriggerAmt" : "1.00",
+  "mobileNumber" : "+254700000001",
+  "waiveCharge" : "NO",
+  "chargeCode" : "STD",
+  "subscriberStatus" : "ACTIVE",
+  "transaction" : {
+    "amount" : -200000
+  }
+}
